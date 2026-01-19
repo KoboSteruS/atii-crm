@@ -1,0 +1,406 @@
+/* ATII CRM - Dark Theme with Red Accent & Neon */
+
+:root {
+  /* Основные цвета ATII */
+  --atii-black: #0a0a0a;
+  --atii-dark: #1a1a1a;
+  --atii-darker: #0f0f0f;
+  --atii-red: #dc2626;
+  --atii-red-bright: #ef4444;
+  --atii-red-dark: #991b1b;
+  --atii-silver: #c0c0c0;
+  --atii-silver-dark: #8b8b8b;
+  --atii-silver-light: #e5e5e5;
+  
+  /* Неоновые эффекты */
+  --neon-red: #ff0000;
+  --neon-red-glow: 0 0 10px rgba(255, 0, 0, 0.5), 0 0 20px rgba(255, 0, 0, 0.3);
+  --neon-red-glow-strong: 0 0 10px rgba(255, 0, 0, 0.8), 0 0 20px rgba(255, 0, 0, 0.6), 0 0 30px rgba(255, 0, 0, 0.4);
+  --neon-silver: #ffffff;
+  --neon-silver-glow: 0 0 8px rgba(255, 255, 255, 0.4), 0 0 16px rgba(255, 255, 255, 0.2);
+}
+
+/* Темная тема по умолчанию */
+body {
+  background: linear-gradient(135deg, var(--atii-black) 0%, var(--atii-darker) 50%, var(--atii-dark) 100%);
+  color: var(--atii-silver);
+  min-height: 100vh;
+}
+
+/* Переопределение фоновых цветов */
+.bg-gray-50 {
+  background-color: var(--atii-darker) !important;
+}
+
+.bg-gray-100 {
+  background-color: var(--atii-dark) !important;
+}
+
+.bg-white {
+  background-color: var(--atii-dark) !important;
+  border: 1px solid rgba(192, 192, 192, 0.1);
+}
+
+/* Текстовые цвета */
+.text-gray-900 {
+  color: var(--atii-silver-light) !important;
+}
+
+.text-gray-700 {
+  color: var(--atii-silver) !important;
+}
+
+.text-gray-600 {
+  color: var(--atii-silver-dark) !important;
+}
+
+.text-gray-500 {
+  color: #6b6b6b !important;
+}
+
+.text-gray-400 {
+  color: #4a4a4a !important;
+}
+
+/* Бордеры */
+.border-gray-200,
+.border-gray-100 {
+  border-color: rgba(192, 192, 192, 0.15) !important;
+}
+
+.border-gray-300 {
+  border-color: rgba(192, 192, 192, 0.25) !important;
+}
+
+/* Красные акценты с неоном */
+.bg-red-600,
+.bg-red-50 {
+  background-color: var(--atii-red) !important;
+  box-shadow: var(--neon-red-glow);
+}
+
+.bg-red-600:hover,
+.hover\:bg-red-700:hover {
+  background-color: var(--atii-red-bright) !important;
+  box-shadow: var(--neon-red-glow-strong);
+  transition: all 0.3s ease;
+}
+
+.text-red-600,
+.text-red-700,
+.text-red-900 {
+  color: var(--atii-red-bright) !important;
+  text-shadow: var(--neon-red-glow);
+}
+
+.border-red-200,
+.border-red-600 {
+  border-color: var(--atii-red) !important;
+  box-shadow: inset var(--neon-red-glow);
+}
+
+/* Синие цвета -> Красные */
+.bg-blue-600,
+.bg-blue-500 {
+  background-color: var(--atii-red) !important;
+  box-shadow: var(--neon-red-glow);
+}
+
+.bg-blue-600:hover,
+.hover\:bg-blue-700:hover {
+  background-color: var(--atii-red-bright) !important;
+  box-shadow: var(--neon-red-glow-strong);
+}
+
+.text-blue-600,
+.text-blue-700 {
+  color: var(--atii-red-bright) !important;
+  text-shadow: var(--neon-red-glow);
+}
+
+.bg-blue-50 {
+  background-color: rgba(220, 38, 38, 0.1) !important;
+  border-color: rgba(220, 38, 38, 0.3) !important;
+}
+
+.border-blue-200 {
+  border-color: var(--atii-red) !important;
+}
+
+/* Зеленые акценты - оставляем но делаем темнее */
+.bg-green-600 {
+  background-color: #15803d !important;
+  box-shadow: 0 0 10px rgba(21, 128, 61, 0.4);
+}
+
+.bg-green-600:hover {
+  background-color: #16a34a !important;
+  box-shadow: 0 0 10px rgba(22, 163, 74, 0.6), 0 0 20px rgba(22, 163, 74, 0.4);
+}
+
+/* Фиолетовые акценты - заменяем на красные */
+.bg-purple-600 {
+  background-color: var(--atii-red-dark) !important;
+  box-shadow: var(--neon-red-glow);
+}
+
+.bg-purple-600:hover {
+  background-color: var(--atii-red) !important;
+  box-shadow: var(--neon-red-glow-strong);
+}
+
+/* Желтые акценты - заменяем на серебро */
+.bg-yellow-50 {
+  background-color: rgba(192, 192, 192, 0.1) !important;
+  border-color: rgba(192, 192, 192, 0.3) !important;
+}
+
+.text-yellow-600,
+.text-yellow-700 {
+  color: var(--atii-silver-light) !important;
+}
+
+/* Кнопки */
+button {
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+button:hover {
+  transform: translateY(-1px);
+}
+
+/* Основные кнопки действий - красные с неоном */
+.bg-red-600 {
+  position: relative;
+  overflow: hidden;
+}
+
+.bg-red-600::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  transform: translate(-50%, -50%);
+  transition: width 0.6s, height 0.6s;
+}
+
+.bg-red-600:hover::before {
+  width: 300px;
+  height: 300px;
+}
+
+/* Кнопка "Добавить" с пульсацией */
+button.bg-red-600:not(.p-2) {
+  animation: pulse-button 3s ease-in-out infinite;
+}
+
+@keyframes pulse-button {
+  0%, 100% {
+    box-shadow: 0 0 10px rgba(220, 38, 38, 0.5), 0 0 20px rgba(220, 38, 38, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 15px rgba(220, 38, 38, 0.7), 0 0 30px rgba(220, 38, 38, 0.5), 0 0 45px rgba(220, 38, 38, 0.3);
+  }
+}
+
+/* Хедер с неоновым эффектом */
+header {
+  background: linear-gradient(90deg, var(--atii-black) 0%, var(--atii-darker) 50%, var(--atii-black) 100%) !important;
+  border-bottom: 2px solid var(--atii-red) !important;
+  box-shadow: 0 4px 20px rgba(220, 38, 38, 0.3);
+}
+
+/* Логотип с неоном - убираем дублирование стилей */
+h1 {
+  filter: drop-shadow(0 0 10px rgba(220, 38, 38, 0.6)) drop-shadow(0 0 20px rgba(220, 38, 38, 0.4));
+  animation: neon-pulse 2s ease-in-out infinite;
+}
+
+@keyframes neon-pulse {
+  0%, 100% {
+    filter: drop-shadow(0 0 10px rgba(220, 38, 38, 0.6)) drop-shadow(0 0 20px rgba(220, 38, 38, 0.4));
+  }
+  50% {
+    filter: drop-shadow(0 0 15px rgba(220, 38, 38, 0.8)) drop-shadow(0 0 30px rgba(220, 38, 38, 0.6)) drop-shadow(0 0 45px rgba(220, 38, 38, 0.4));
+  }
+}
+
+/* Сайдбар */
+.w-64 {
+  background: linear-gradient(180deg, var(--atii-darker) 0%, var(--atii-black) 100%) !important;
+  border-right: 1px solid rgba(220, 38, 38, 0.3) !important;
+}
+
+/* Активный пункт меню */
+.bg-gray-200 {
+  background: linear-gradient(90deg, rgba(220, 38, 38, 0.2), rgba(220, 38, 38, 0.1)) !important;
+  border-left: 3px solid var(--atii-red) !important;
+  box-shadow: var(--neon-red-glow);
+}
+
+/* Карточки */
+.bg-white.p-6.rounded-lg {
+  background: linear-gradient(135deg, rgba(26, 26, 26, 0.8), rgba(15, 15, 15, 0.9)) !important;
+  border: 1px solid rgba(192, 192, 192, 0.2) !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+}
+
+/* Таблицы */
+table {
+  background-color: transparent !important;
+}
+
+tr.hover\:bg-gray-50:hover {
+  background-color: rgba(220, 38, 38, 0.05) !important;
+  box-shadow: inset 2px 0 0 var(--atii-red);
+}
+
+/* Инпуты */
+input, textarea, select {
+  background-color: rgba(26, 26, 26, 0.8) !important;
+  border: 1px solid rgba(192, 192, 192, 0.2) !important;
+  color: var(--atii-silver-light) !important;
+  transition: all 0.3s ease;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: var(--atii-red) !important;
+  box-shadow: var(--neon-red-glow) !important;
+  outline: none !important;
+}
+
+input::placeholder, textarea::placeholder {
+  color: var(--atii-silver-dark) !important;
+}
+
+/* Модальные окна */
+.bg-black\/50 {
+  background-color: rgba(0, 0, 0, 0.85) !important;
+  backdrop-filter: blur(8px);
+}
+
+.max-w-4xl {
+  background: linear-gradient(135deg, var(--atii-dark), var(--atii-darker)) !important;
+  border: 2px solid var(--atii-red) !important;
+  box-shadow: 0 0 40px rgba(220, 38, 38, 0.4), 0 20px 60px rgba(0, 0, 0, 0.8) !important;
+}
+
+/* Статусы */
+.bg-gray-500 {
+  background-color: #4a4a4a !important;
+}
+
+.bg-blue-500 {
+  background-color: var(--atii-red) !important;
+  box-shadow: var(--neon-red-glow);
+}
+
+.bg-purple-500 {
+  background-color: #8b1a1a !important;
+  box-shadow: 0 0 10px rgba(139, 26, 26, 0.5);
+}
+
+.bg-green-500 {
+  background-color: #15803d !important;
+  box-shadow: 0 0 10px rgba(21, 128, 61, 0.4);
+}
+
+/* Скроллбар */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--atii-darker);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--atii-red-dark), var(--atii-red));
+  border-radius: 5px;
+  box-shadow: var(--neon-red-glow);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, var(--atii-red), var(--atii-red-bright));
+  box-shadow: var(--neon-red-glow-strong);
+}
+
+/* Hover эффекты для серебра */
+.hover\:bg-gray-100:hover,
+.hover\:bg-gray-50:hover {
+  background-color: rgba(192, 192, 192, 0.08) !important;
+}
+
+.hover\:text-gray-900:hover {
+  color: var(--atii-silver-light) !important;
+  text-shadow: var(--neon-silver-glow);
+}
+
+/* Иконки с неоновым свечением */
+svg {
+  filter: drop-shadow(0 0 2px rgba(255, 255, 255, 0.3));
+  transition: filter 0.3s ease;
+}
+
+button:hover svg {
+  filter: drop-shadow(0 0 4px rgba(255, 255, 255, 0.5));
+}
+
+/* Статистические карточки */
+.bg-blue-50,
+.bg-yellow-50,
+.bg-green-50,
+.bg-red-50 {
+  background: rgba(26, 26, 26, 0.6) !important;
+  border: 1px solid rgba(192, 192, 192, 0.15) !important;
+}
+
+.bg-blue-50 .text-blue-600 {
+  color: var(--atii-red-bright) !important;
+}
+
+.bg-green-50 .text-green-600 {
+  color: #22c55e !important;
+}
+
+/* Анимация загрузки */
+@keyframes spin-neon {
+  from {
+    transform: rotate(0deg);
+    filter: drop-shadow(0 0 5px var(--atii-red));
+  }
+  to {
+    transform: rotate(360deg);
+    filter: drop-shadow(0 0 10px var(--atii-red-bright));
+  }
+}
+
+.animate-spin {
+  animation: spin-neon 1s linear infinite;
+}
+
+/* Особые эффекты для заголовков */
+h2, h3, h4 {
+  color: var(--atii-silver-light) !important;
+  text-shadow: 0 0 10px rgba(192, 192, 192, 0.2);
+}
+
+/* Фоны для alert-блоков */
+.bg-red-50.border-red-200 {
+  background: rgba(220, 38, 38, 0.1) !important;
+  border: 1px solid var(--atii-red) !important;
+  box-shadow: inset var(--neon-red-glow);
+}
+
+.bg-blue-50.border-blue-200 {
+  background: rgba(26, 26, 26, 0.8) !important;
+  border: 1px solid rgba(192, 192, 192, 0.3) !important;
+}
